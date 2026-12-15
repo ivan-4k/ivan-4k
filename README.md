@@ -102,7 +102,6 @@
 | 🎓 **Akademik Filament** (Universitas Dummy Jaya) | 🎯 Completed Quest | ██████████ 100% | Sistem akademik multi-panel (Laravel + Filament v4) — Portal, Biro Akademik, Mahasiswa, Dosen, Prodi, Rektor, PMB |
 | 🚌 **SIBUS** (Rajendra Tours & Travel) | 🕵️ Awaiting Client Review | ██████████ 100% | Sistem booking bus & tour, migrasi ke Laravel 13, Midtrans Snap payment + Google OAuth member guard — development done, nunggu review klien |
 | 🏰 **E-Kinerja** (Ekin Yamali) | 🎯 Completed Quest | ██████████ 100% | Sistem kinerja & absensi GPS pegawai, migrasi dari legacy PHP |
-| 🏪 **Rental-Laravel** | 🤝 Guild Assist | ███░░░░░░░ Helping out | Cuma bantu-bantu dikit, punya temen |
 | 📱 **Flutter Seven Coffee** | 🎯 Completed Quest | ██████████ 100% | App manajemen staff resto, ML Kit + Provider |
 
 <br>
